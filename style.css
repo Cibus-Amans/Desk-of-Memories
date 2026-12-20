@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+* {
+    box-sizing: border-box;
+}
+body {
+    background-color: #f2c875;
+    color: #61450c;
+    font-family: 'Patrick Hand', serif;
+    text-align: center;
+}
+
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
+}
+
+.drawer {
+    display: none;
+}
