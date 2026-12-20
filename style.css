@@ -179,3 +179,28 @@ figcaption {
 #left-drawer:hover {
     transform: translateX(-165px);
 }
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 30px;
+    padding-right: 32px;
+}
+
+#right-drawer:hover {
+    transform: translateX(165px);
+}
+
+#right-drawer h2,
+#right-drawer p {
+    background-color: #ffffff;
+    padding: 6px 8px;
+    margin-top: 0;
+    
+}
+
+#right-drawer p {
+    margin-top: 0;
+}
